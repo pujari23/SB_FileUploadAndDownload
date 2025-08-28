@@ -36,8 +36,9 @@ public class PANDetails {
     @Column(name = "form_type")
     private String formType;
 
+    @Enumerated(EnumType.STRING)
     @Column(name = "quarter")
-    private String quarter;
+    private Quarter quarter;
 
     @Column(name = "pan_status")
     private String panStatus;

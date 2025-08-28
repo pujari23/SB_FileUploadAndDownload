@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PanExcelDownloadApplication<PAN-Excel-download>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.example.PAN_Errors.PAN_Excel_download.PanExcelDownloadApplication",
+            "projectName": "PAN-Excel-download",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

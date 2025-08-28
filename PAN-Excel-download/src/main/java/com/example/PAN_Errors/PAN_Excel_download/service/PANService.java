@@ -34,7 +34,7 @@ public class PANService {
         panDetails.setNameDeductee(dto.getNameDeductee());
         panDetails.setFinancialYear(dto.getFinancialYear());
         panDetails.setFormType(dto.getFormType());
-        panDetails.setQuarter(dto.getQuarter());
+        //panDetails.setQuarter(dto.getQuarter());
         panDetails.setPanStatus("Unknown"); // default or later calculated
         repository.save(panDetails);
     }
@@ -52,7 +52,7 @@ public class PANService {
         headerRow.createCell(3).setCellValue("Name of Deductee");
         headerRow.createCell(4).setCellValue("Financial Year");
         headerRow.createCell(5).setCellValue("Form Type");
-        headerRow.createCell(6).setCellValue("Quarter");
+        //headerRow.createCell(6).setCellValue("Quarter");
         headerRow.createCell(7).setCellValue("PAN Status");
 
         int dataRowIndex = 1;
@@ -64,7 +64,7 @@ public class PANService {
             dataRow.createCell(3).setCellValue(panDetails.getNameDeductee());
             dataRow.createCell(4).setCellValue(panDetails.getFinancialYear());
             dataRow.createCell(5).setCellValue(panDetails.getFormType());
-            dataRow.createCell(6).setCellValue(panDetails.getQuarter());
+            //dataRow.createCell(6).setCellValue(panDetails.getQuarter());
             dataRow.createCell(7).setCellValue(panDetails.getPanStatus());
             dataRowIndex++;
         }

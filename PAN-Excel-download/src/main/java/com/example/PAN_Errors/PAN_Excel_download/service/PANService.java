@@ -1,9 +1,7 @@
 package com.example.PAN_Errors.PAN_Excel_download.service;
 
-import com.example.PAN_Errors.PAN_Excel_download.PANDetailsRepository;
-import com.example.PAN_Errors.PAN_Excel_download.dto.PANDetailsDTO;
+import com.example.PAN_Errors.PAN_Excel_download.repository.PANDetailsRepository;
 import com.example.PAN_Errors.PAN_Excel_download.dto.PANDetailsRequestDto;
-import com.example.PAN_Errors.PAN_Excel_download.dto.SearchRequest;
 import com.example.PAN_Errors.PAN_Excel_download.entity.PANDetails;
 import jakarta.servlet.ServletOutputStream;
 import jakarta.servlet.http.HttpServletResponse;
@@ -14,10 +12,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
 import java.io.IOException;
-import java.util.ArrayList;
 import java.util.List;
-import java.util.concurrent.atomic.AtomicInteger;
-import java.util.stream.Collectors;
 
 @Service
 public class PANService {

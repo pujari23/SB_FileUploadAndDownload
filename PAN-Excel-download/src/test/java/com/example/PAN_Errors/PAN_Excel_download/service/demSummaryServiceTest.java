@@ -2,7 +2,8 @@
 
         package com.example.PAN_Errors.PAN_Excel_download.service;
     
-    import com.example.PAN_Errors.PAN_Excel_download.PANDetailsRepository;
+    import com.example.PAN_Errors.PAN_Excel_download.repository.FetchQuarter;
+    import com.example.PAN_Errors.PAN_Excel_download.repository.PANDetailsRepository;
 import com.example.PAN_Errors.PAN_Excel_download.entity.Quarter;
     import org.junit.jupiter.api.Test;
     import org.junit.jupiter.api.extension.ExtendWith;
@@ -18,7 +19,8 @@ import com.example.PAN_Errors.PAN_Excel_download.entity.Quarter;
     public class demSummaryServiceTest {
     
         @Mock
-        private PANDetailsRepository mockRepository; // Replace with your actual repository
+       // private PANDetailsRepository mockRepository; // Replace with your actual repository
+        private FetchQuarter mockRepository;
     
         @InjectMocks
         private demSummaryService service;
